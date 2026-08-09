@@ -26,9 +26,8 @@
 				<br>
 				<center><h4>Homebrews made by this user:</h4></center>
 				<br>
-				<div class="row no-padding">
-					<div class="fixed-table-container" ng-class="{'no-rows': conf.hbs.length == 0}">
-						<table data-toggle="table" class="table table-hover">
+					<div class="row no-padding">
+						<table ng-if="conf.hbs.length == 0" class="table table-hover" style="margin-bottom:0;">
 							<thead>
 								<tr>
 									<th>Icon</th>
@@ -37,7 +36,18 @@
 									<th>Download</th>
 								</tr>
 							</thead>
-							<tbody ng-if="conf.hbs.length > 0">
+						</table>
+						<div class="fixed-table-container" ng-if="conf.hbs.length > 0">
+							<table data-toggle="table" class="table table-hover">
+								<thead>
+									<tr>
+									<th>Icon</th>
+									<th>Title</th>
+									<th>Last Update</th>
+									<th>Download</th>
+									</tr>
+								</thead>
+								<tbody>
 								<tr ng-repeat="brew in conf.hbs track by $index">
 									<td><a href="#/info/{{brew.id}}"><img class="icon" ng-src="icons/{{brew.icon}}" style="max-width: 64px;" /></a></td>
 									<td><a href="#/info/{{brew.id}}">{{brew.name}} {{brew.version}}</a></td>
@@ -47,16 +57,15 @@
 										<a href="{{brew.data}}" ng-if="brew.data.length > 0"><br><input type="submit" value="Download Data Files" class="btn btn-primary" /></a>
 									</td>
 								</tr>
-							</tbody>
-						</table>
+								</tbody>
+							</table>
+						</div>
 					</div>
-				</div>
 				<br>
 				<center><h4>Plugins made by this user:</h4></center>
 				<br>
-				<div class="row no-padding">
-					<div class="fixed-table-container" ng-class="{'no-rows': conf.plugins.length == 0}">
-						<table data-toggle="table" class="table table-hover">
+					<div class="row no-padding">
+						<table ng-if="conf.plugins.length == 0" class="table table-hover" style="margin-bottom:0;">
 							<thead>
 								<tr>
 									<th>Title</th>
@@ -64,7 +73,17 @@
 									<th>Download</th>
 								</tr>
 							</thead>
-							<tbody ng-if="conf.plugins.length > 0">
+						</table>
+						<div class="fixed-table-container" ng-if="conf.plugins.length > 0">
+							<table data-toggle="table" class="table table-hover">
+								<thead>
+									<tr>
+									<th>Title</th>
+									<th>Last Update</th>
+									<th>Download</th>
+									</tr>
+								</thead>
+								<tbody>
 								<tr ng-repeat="brew in conf.plugins track by $index">
 									<td><a href="#/info/{{brew.id}}">{{brew.name}} {{brew.version}}</a></td>
 									<td>{{brew.date}}</td>
@@ -72,15 +91,14 @@
 										<a href="{{brew.url}}"><input type="submit" value="Download Plugin" class="btn btn-primary" /></a>
 									</td>
 								</tr>
-							</tbody>
-						</table>
+								</tbody>
+							</table>
+						</div>
 					</div>
-				</div>
 				<center><h4>PSP Homebrews made by this user:</h4></center>
 				<br>
-				<div class="row no-padding">
-					<div class="fixed-table-container" ng-class="{'no-rows': conf.psp.length == 0}">
-						<table data-toggle="table" class="table table-hover">
+					<div class="row no-padding">
+						<table ng-if="conf.psp.length == 0" class="table table-hover" style="margin-bottom:0;">
 							<thead>
 								<tr>
 									<th>Icon</th>
@@ -89,7 +107,18 @@
 									<th>Download</th>
 								</tr>
 							</thead>
-							<tbody ng-if="conf.psp.length > 0">
+						</table>
+						<div class="fixed-table-container" ng-if="conf.psp.length > 0">
+							<table data-toggle="table" class="table table-hover">
+								<thead>
+									<tr>
+									<th>Icon</th>
+									<th>Title</th>
+									<th>Last Update</th>
+									<th>Download</th>
+									</tr>
+								</thead>
+								<tbody>
 								<tr ng-repeat="brew in conf.psp track by $index">
 									<td><a href="#/info/{{brew.id}}"><img class="icon" ng-src="icons/{{brew.icon}}" style="max-width: 64px;" /></a></td>
 									<td><a href="#/info/{{brew.id}}">{{brew.name}} {{brew.version}}</a></td>
@@ -98,15 +127,14 @@
 										<a href="{{brew.url}}"><input type="submit" value="Download Homebrew" class="btn btn-primary" /></a>
 									</td>
 								</tr>
-							</tbody>
-						</table>
+								</tbody>
+							</table>
+						</div>
 					</div>
-				</div>
 				<center><h4>PC Tools made by this user:</h4></center>
 				<br>
-				<div class="row no-padding">
-					<div class="fixed-table-container" ng-class="{'no-rows': conf.tools.length == 0}">
-						<table data-toggle="table" class="table table-hover">
+					<div class="row no-padding">
+						<table ng-if="conf.tools.length == 0" class="table table-hover" style="margin-bottom:0;">
 							<thead>
 								<tr>
 									<th>Title</th>
@@ -114,7 +142,17 @@
 									<th>Download</th>
 								</tr>
 							</thead>
-							<tbody ng-if="conf.tools.length > 0">
+						</table>
+						<div class="fixed-table-container" ng-if="conf.tools.length > 0">
+							<table data-toggle="table" class="table table-hover">
+								<thead>
+									<tr>
+									<th>Title</th>
+									<th>Last Update</th>
+									<th>Download</th>
+									</tr>
+								</thead>
+								<tbody>
 								<tr ng-repeat="brew in conf.tools track by $index">
 									<td><a href="#/info/{{brew.id}}">{{brew.name}} {{brew.version}}</a></td>
 									<td>{{brew.date}}</td>
@@ -122,10 +160,10 @@
 										<a href="{{brew.url}}"><input type="submit" value="Download Tool" class="btn btn-primary" /></a>
 									</td>
 								</tr>
-							</tbody>
-						</table>
+								</tbody>
+							</table>
+						</div>
 					</div>
-				</div>
 			</div>
 		</div>
 	</div>

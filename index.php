@@ -33,10 +33,6 @@
 				font-family: 'Roboto', sans-serif !important;
 				font-weight: 300 !important;
 			}
-			/* kills the empty-table border strip */
-			.fixed-table-container.no-rows {
-				border: none !important;
-			}
 		</style>
 		<script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ=" crossorigin="anonymous"></script>
 		<link rel="icon" href="favicon.ico" type="image/x-icon"/>
