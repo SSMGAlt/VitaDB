@@ -1,8 +1,5 @@
 <?php
-// Minimal Bluesky (AT Protocol) client for posting release announcements.
-// Needs $bluesky_handle and $bluesky_app_password from config.php - use an
-// app password (Settings > App Passwords on bsky.app), never the main
-// account password. See the Bluesky setup guide for how to get one.
+// Minimal Bluesky (AT Protocol) client for posting release announcements. Needs $bluesky_handle and $bluesky_app_password from config.php - use an app password (Settings > App Passwords on bsky.app), never the main account password. See the Bluesky setup guide for how to get one.
 
 class Bluesky {
 	private $pds = "https://bsky.social";

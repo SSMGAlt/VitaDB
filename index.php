@@ -211,15 +211,15 @@
 					</a>
 				</li>
 				<li ng-if="user  && user.role < 3">
-					<a href="#/submit3">
-						<i class="fa fa-plus" aria-hidden="true"></i> &nbsp;
-						Submit a new PC tool
-					</a>
-				</li>
-				<li ng-if="user  && user.role < 3">
 					<a href="#/submit4">
 						<i class="fa fa-plus" aria-hidden="true"></i> &nbsp;
 						Submit a new PSP homebrew
+					</a>
+				</li>
+				<li ng-if="user  && user.role < 3">
+					<a href="#/submit3">
+						<i class="fa fa-plus" aria-hidden="true"></i> &nbsp;
+						Submit a new PC tool
 					</a>
 				</li>
 				<li ng-if="user">

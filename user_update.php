@@ -42,8 +42,8 @@
 	}
 	
 	// Updating CSRF token
-	/*$new_xsrf = updateXSRF($con);
-	$_COOKIE['XSRF-TOKEN'] = $new_xsrf;*/
+	// $new_xsrf = updateXSRF($con);
+	// $_COOKIE['XSRF-TOKEN'] = $new_xsrf;
 	
 	$sth = mysqli_prepare($con,"SELECT roles FROM vitadb_users WHERE email=? AND password=? AND name=?");
 	mysqli_stmt_bind_param($sth, "sss", $email, $pass, $name);

@@ -1,8 +1,6 @@
 <?php
 
-	// Ranks developers by number of Game Ports (type = 2) they've made.
-	// Multi-author entries ("Name1 & Name2") are split and each person
-	// credited individually, same convention used everywhere else in the app.
+	// Ranks developers by number of Game Ports (type = 2) they've made. Multi-author entries ("Name1 & Name2") are split and each person credited individually, same convention used everywhere else in the app.
 
 	// Creating connection
 	include 'config.php';

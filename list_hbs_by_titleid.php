@@ -20,14 +20,14 @@
 			$r['url'] = $masked_link;
 			
 			// Redirect patch for when bintray is off
-			/*$data = $r['data'];
-			$data = str_replace("https://bintray.com/vitadb/VitaDB/download_file?file_path=",
-				"https://dl.coolatoms.org/vitadb/",
-				$data);
-			$data = str_replace("%2F", "/", $data);
-			$data = str_replace("+", " ", $data);
-			unset($r['data']);
-			$r['data'] = $data;*/
+			// $data = $r['data'];
+			// $data = str_replace("https://bintray.com/vitadb/VitaDB/download_file?file_path=",
+			// 	"https://dl.coolatoms.org/vitadb/",
+			// 	$data);
+			// $data = str_replace("%2F", "/", $data);
+			// $data = str_replace("+", " ", $data);
+			// unset($r['data']);
+			// $r['data'] = $data;
 			
 			$rows[] = $r;
 		}

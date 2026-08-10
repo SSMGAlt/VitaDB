@@ -61,7 +61,6 @@
 							</table>
 						</div>
 					</div>
-				<br>
 				<center><h4>Plugins made by this user:</h4></center>
 				<br>
 					<div class="row no-padding">

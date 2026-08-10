@@ -2,10 +2,7 @@
 	$max_downloads_per_day = 100;
 	$abort = false;
 	
-	/**
-	 * Ensures an ip address is both a valid IP and does not fall within
-	 * a private network range.
-	 */
+	// Ensures an ip address is both a valid IP and does not fall within a private network range.
 	function validate_ip($ip) {
 		if (strtolower($ip) === 'unknown')
 			return false;
@@ -15,9 +12,7 @@
 
 		// if the ip is set and not equivalent to 255.255.255.255
 		if ($ip !== false && $ip !== -1) {
-			// make sure to get unsigned long representation of ip
-			// due to discrepancies between 32 and 64 bit OSes and
-			// signed numbers (ints default to signed in PHP)
+			// make sure to get unsigned long representation of ip due to discrepancies between 32 and 64 bit OSes and signed numbers (ints default to signed in PHP)
 			$ip = sprintf('%u', $ip);
 			// do private network range checking
 			if ($ip >= 0 && $ip <= 50331647) return false;
