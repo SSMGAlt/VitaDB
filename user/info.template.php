@@ -27,7 +27,7 @@
 				<center><h4>Homebrews made by this user:</h4></center>
 				<br>
 					<div class="row no-padding">
-						<table ng-if="conf.hbs.length == 0" class="table table-hover" style="margin-bottom:0;">
+						<table ng-if="conf.hbs.length == 0" class="table table-hover" style="margin-bottom:0; border: 1px solid #112031;">
 							<thead>
 								<tr>
 									<th>Icon</th>
@@ -65,7 +65,7 @@
 				<center><h4>Plugins made by this user:</h4></center>
 				<br>
 					<div class="row no-padding">
-						<table ng-if="conf.plugins.length == 0" class="table table-hover" style="margin-bottom:0;">
+						<table ng-if="conf.plugins.length == 0" class="table table-hover" style="margin-bottom:0; border: 1px solid #112031;">
 							<thead>
 								<tr>
 									<th>Title</th>
@@ -98,7 +98,7 @@
 				<center><h4>PSP Homebrews made by this user:</h4></center>
 				<br>
 					<div class="row no-padding">
-						<table ng-if="conf.psp.length == 0" class="table table-hover" style="margin-bottom:0;">
+						<table ng-if="conf.psp.length == 0" class="table table-hover" style="margin-bottom:0; border: 1px solid #112031;">
 							<thead>
 								<tr>
 									<th>Icon</th>
@@ -134,7 +134,7 @@
 				<center><h4>PC Tools made by this user:</h4></center>
 				<br>
 					<div class="row no-padding">
-						<table ng-if="conf.tools.length == 0" class="table table-hover" style="margin-bottom:0;">
+						<table ng-if="conf.tools.length == 0" class="table table-hover" style="margin-bottom:0; border: 1px solid #112031;">
 							<thead>
 								<tr>
 									<th>Title</th>
